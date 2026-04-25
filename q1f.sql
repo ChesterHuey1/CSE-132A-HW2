@@ -1,4 +1,4 @@
-SELECT c1.name, c2.name
+SELECT c1.name AS name1, c2.name AS name2
 FROM customer c1
 JOIN customer c2 ON c1.name < c2.name
 WHERE NOT EXISTS (
